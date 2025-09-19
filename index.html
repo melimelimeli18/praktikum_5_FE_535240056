@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lifestyle Vibes</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- NAVBAR -->
+<header class="navbar">
+<div class="logo">Lifestyle Vibes</div>
+<nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="#">Subscribe</a>
+    <div class="search-bar">
+    <input type="text" placeholder="Search...">
+    <button>Search</button>
+    </div>
+</nav>
+<div class="hamburger" id="hamburger">
+    <!-- Hamburger bars -->
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-text">
+    <h1>Welcome to the Lifestyle Hub</h1>
+    <p>Explore trends, wellness, and living your best life.</p>
+    <a href="#latest" class="btn">Get Started</a>
+</div>
+<div class="hero-img">
+    <!-- Placeholder image -->
+    <img src="images/andrew-a-Tgfu-dzmjGo-unsplash.jpg" alt="Hero image">
+    <!-- https://via.placeholder.com/500x300 -->
+     <a target="_blank" href="https://unsplash.com/photos/a-man-driving-a-car-on-a-road-with-mountains-in-the-background-Tgfu-dzmjGo">Photo by Andrew in Unsplash</a>
+</div>
+</section>
+
+<!-- CONTENT -->
+<main>
+<section id="latest" class="content">
+<h2>Latest in Wellness</h2>
+<p>Discover the latest trends in wellness, meditation techniques, and fitness tips.</p>
+
+<article class="post">
+    <div class="post-text">
+    <h3>Breaking: Wellness Retreats 2024</h3>
+    <p>Explore the best retreats to recharge in 2024.</p>
+    <a href="#">Read More</a>
+    </div>
+    <div class="post-img">
+    <img src="images/nick-west-4M-5WBrG5-c-unsplash.jpg" alt="Retreats">
+    </div>
+</article>
+
+<article class="post">
+    <div class="post-text">
+    <h3>The Rise of Sustainable Fashion</h3>
+    <p>How sustainable fashion is transforming the industry.</p>
+    <a href="#">Read More</a>
+    </div>
+    <div class="post-img">
+    <img src="images/vasilis-caravitis-ea5XZGBdQJU-unsplash.jpg" alt="Fashion">
+    </div>
+</article>
+
+<article class="post">
+    <div class="post-text">
+    <h3>Mindfulness for Beginners</h3>
+    <p>A guide to starting your mindfulness journey with ease.</p>
+    <a href="#">Read More</a>
+    </div>
+    <div class="post-img">
+    <img src="images/florian-marette-6KTGUyQr5P0-unsplash.jpg" alt="Mindfulness">
+    </div>
+</article>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+<p>&copy; 2025 Lifestyle Vibes | All Rights Reserved.</p>
+</footer>
+
+<script>
+// Mobile menu toggle
+const hamburger = document.getElementById("hamburger");
+const navLinks = document.getElementById("navLinks");
+
+hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+    hamburger.classList.toggle("open");
+});
+</script>
+</body>
+</html>
